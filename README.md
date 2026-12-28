@@ -51,6 +51,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | [0268-missing-number](https://github.com/shahmasharin/leetcode_solutions/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/shahmasharin/leetcode_solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
 | [0414-third-maximum-number](https://github.com/shahmasharin/leetcode_solutions/tree/main/0414-third-maximum-number/) | Easy |
+| [0704-binary-search](https://github.com/shahmasharin/leetcode_solutions/tree/main/0704-binary-search/) | Easy |
 | [1122-relative-sort-array](https://github.com/shahmasharin/leetcode_solutions/tree/main/1122-relative-sort-array/) | Easy |
 | [1528-shuffle-string](https://github.com/shahmasharin/leetcode_solutions/tree/main/1528-shuffle-string/) | Easy |
 | [2706-buy-two-chocolates](https://github.com/shahmasharin/leetcode_solutions/tree/main/2706-buy-two-chocolates/) | Easy |
@@ -121,6 +122,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | ------- | ------- |
 | [0268-missing-number](https://github.com/shahmasharin/leetcode_solutions/tree/main/0268-missing-number/) | Easy |
 | [0349-intersection-of-two-arrays](https://github.com/shahmasharin/leetcode_solutions/tree/main/0349-intersection-of-two-arrays/) | Easy |
+| [0704-binary-search](https://github.com/shahmasharin/leetcode_solutions/tree/main/0704-binary-search/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
 | ------- | ------- |
